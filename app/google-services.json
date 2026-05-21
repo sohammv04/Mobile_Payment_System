@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "345920897102",
+    "project_id": "tweenpay27",
+    "storage_bucket": "tweenpay27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345920897102:android:4cf6b081f0c90f3728431f",
+        "android_client_info": {
+          "package_name": "com.example.tweenpay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAa9IgmJa3C4EaBmBqymfNlVZIcGlwSYfg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

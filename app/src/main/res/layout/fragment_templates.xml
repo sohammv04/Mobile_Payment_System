@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/templates_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/ic_image">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Budget Templates"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvTemplateTotal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Planned: ₹0.00"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/templateRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:nestedScrollingEnabled="false" />
+
+        <Button
+            android:id="@+id/btnSaveTemplates"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="Save Template Amounts"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/black"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Goal Jars"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="18dp" />
+
+        <TextView
+            android:id="@+id/tvGoalPhone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Phone: ₹0 / ₹20000"
+            android:textColor="@color/black"
+            android:layout_marginTop="8dp" />
+
+        <ProgressBar
+            android:id="@+id/pbGoalPhone"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="10dp"
+            android:max="20000"
+            android:progress="0" />
+
+        <TextView
+            android:id="@+id/tvGoalTrip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Trip: ₹0 / ₹10000"
+            android:textColor="@color/black"
+            android:layout_marginTop="10dp" />
+
+        <ProgressBar
+            android:id="@+id/pbGoalTrip"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="10dp"
+            android:max="10000"
+            android:progress="0" />
+
+        <TextView
+            android:id="@+id/tvGoalGift"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gifts: ₹0 / ₹5000"
+            android:textColor="@color/black"
+            android:layout_marginTop="10dp" />
+
+        <ProgressBar
+            android:id="@+id/pbGoalGift"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="10dp"
+            android:max="5000"
+            android:progress="0" />
+
+        <Button
+            android:id="@+id/btnAddGoalContribution"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="Add to Goal Jar"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/black"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Learning Layer (FinEd)"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="18dp" />
+
+        <TextView
+            android:id="@+id/tvLearningStreak"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Learning streak: 0 days"
+            android:textColor="@color/black"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnLessonBudget"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="Lesson: Smart Budgeting"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/black"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnLessonScam"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="Lesson: Scam Safety"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/black"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnLessonSaving"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="Lesson: Saving Habits"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/black"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

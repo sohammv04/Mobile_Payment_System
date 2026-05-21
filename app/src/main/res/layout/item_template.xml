@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="@drawable/template_card_bg"
+    android:layout_marginBottom="8dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/templateTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Template Title"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/templateAmount"
+        android:layout_width="100dp"
+        android:layout_height="48dp"
+        android:minHeight="48dp"
+        android:inputType="numberDecimal"
+        android:hint="₹"
+        android:textSize="15sp"
+        android:padding="8dp"
+        android:background="@android:drawable/edit_text" />
+</LinearLayout>

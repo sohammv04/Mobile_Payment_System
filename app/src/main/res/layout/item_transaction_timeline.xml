@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/template_card_bg"
+    android:layout_marginBottom="8dp">
+
+    <TextView
+        android:id="@+id/tvTxnDirection"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sent"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/tvTxnAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="- ₹100.00"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        android:layout_marginTop="2dp" />
+
+    <TextView
+        android:id="@+id/tvTxnCounterparty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="With: user_123"
+        android:textColor="@color/black"
+        android:textSize="13sp"
+        android:layout_marginTop="2dp" />
+
+    <TextView
+        android:id="@+id/tvTxnTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="01 May, 1:00 AM"
+        android:textColor="@color/black"
+        android:textSize="12sp"
+        android:layout_marginTop="2dp" />
+</LinearLayout>
